@@ -1,0 +1,25 @@
+.footer {
+}
+
+.logo {
+  max-width: 225px;
+}
+
+.description {
+  margin-top: 5px;
+}
+
+.inner {
+  display: flex;
+  justify-content: space-between;
+}
+
+.wrapper {
+  width: 160px;
+}
+
+.link {
+  display: block;
+
+  padding: 25px;
+}
